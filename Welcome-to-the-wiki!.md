@@ -43,6 +43,7 @@ $(function() {
 	var map = new ADOFAI(); // create a default level
 	
 	map.pathData.forEach((path, floor) => { // for each path
+		floor++ // we add 1 here because we don't want to add a event at floor 0
 		var setSpeedAction = new ADOFAI.Action(floor, "SetSpeed"); // create a SetSpeed action
 		setSpeedAction.eventValue.isSpeedTypeBPM = false; // set speed type to multiplier
 		setSpeedAction.eventValue.BPM_Multiplier = 1.15; // set bpm multiplier to 1.15
