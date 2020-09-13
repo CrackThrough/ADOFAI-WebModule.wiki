@@ -1,8 +1,8 @@
 # Welcome to the wiki!
 
 ## Index
-- Getting started
-- Documentation
+- [Getting started](https://github.com/CrackThrough/ADOFAI-WebModule/wiki/Welcome-to-the-wiki!#getting-started)
+- [Documentation](https://github.com/CrackThrough/ADOFAI-WebModule/wiki/Welcome-to-the-wiki!#getting-started)
 
 ## Getting started
 
