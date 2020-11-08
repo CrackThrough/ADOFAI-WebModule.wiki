@@ -1,12 +1,14 @@
 # Welcome to the wiki!
 
 ## Index
+
 - [Getting started](https://github.com/CrackThrough/ADOFAI-WebModule/wiki/Welcome-to-the-wiki!#getting-started)
 - [Documentation](https://github.com/CrackThrough/ADOFAI-WebModule/wiki/Welcome-to-the-wiki!#documentation)
 
 ## Getting started
 
 ### Setting up environment
+
 SKIP THIS if you know how to host an HTML file and test things there on your own.
 
 The first thing you should do is importing the class, so you can interact with them.
@@ -23,41 +25,49 @@ Let's begin with that. (Here I will use node.js, but if you don't want to use it
 6. Open a web browser and **go to localhost:8080**. Done! Now you can apply your changes by refreshing in there.
 
 ### Using the module
+
 SKIP THIS if you know how to use this module.
 
 First of all, you should create your own javascript file for your website and import it.
 You can do it by copy pasting the code below.
+
 ```html
 <head>
-	<script src="yourfile.js" type="module" ></script>
+  <script src="yourfile.js" type="module"></script>
 </head>
 ...
 ```
+
 Here you see `type="module"`, this is required to use the module I made.
 
 Now your javascript code (I will be using jQuery, but this is not needed):
-```js
-import ADOFAI from "./any/path/ADOFAI-WebModule.js"
 
-$(function() {
-	var map = new ADOFAI(); // create a default level
-	
-	map.pathData.forEach((path, floor) => { // for each path
-		floor++; // we add 1 here because we don't want to add a event at floor 0
-		var setSpeedAction = new ADOFAI.Action(floor, "SetSpeed"); // create a SetSpeed action
-		setSpeedAction.eventValue.isSpeedTypeBPM = false; // set speed type to multiplier
-		setSpeedAction.eventValue.BPM_Multiplier = 1.15; // set bpm multiplier to 1.15
-		
-		map.actions.push(setSpeedAction); // push the action into map's action list
-	});
-	
-	console.log(map.actions); // output the value
+```js
+import ADOFAI from "./any/path/ADOFAI-WebModule.js";
+
+$(function () {
+  var map = new ADOFAI(); // create a default level
+
+  map.pathData.forEach((path, floor) => {
+    // for each path
+    floor++; // we add 1 here because we don't want to add a event at floor 0
+    var setSpeedAction = new ADOFAI.Action(floor, "SetSpeed"); // create a SetSpeed action
+    setSpeedAction.eventValue.isSpeedTypeBPM = false; // set speed type to multiplier
+    setSpeedAction.eventValue.BPM_Multiplier = 1.15; // set bpm multiplier to 1.15
+
+    map.actions.push(setSpeedAction); // push the action into map's action list
+  });
+
+  console.log(map.actions); // output the value
 });
 ```
+
 After the document is ready, you can create a level and modify it by creating an instance of the module directly, just like above.
 
 And that is how you use this module.
 
 ## Documentation
 
-Documentation is currently being worked on. Sorry for the inconvenience.
+You can read the doc [here](https://github.com/CrackThrough/ADOFAI-WebModule/wiki/Documentation).
+
+This module can be used very easily on Visual Studio Code. There are a lot of comments, the autocompletion should work well.
