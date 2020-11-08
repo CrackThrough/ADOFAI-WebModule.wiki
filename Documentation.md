@@ -1,22 +1,22 @@
-### ADOFAI class
+## ADOFAI class
 
 #### Non-static
 
-- pathData `ADOFAI.PathData[]`
-- settings `Settings Object`
-- actions `ADOFAI.Action[]`
+- [pathData](https://github.com/CrackThrough/ADOFAI-WebModule/wiki/Documentation#non-static-pathdata) `ADOFAI.PathData[]`
+- [settings](https://github.com/CrackThrough/ADOFAI-WebModule/wiki/Documentation#non-static-settings) `Settings Object`
+- [actions](https://github.com/CrackThrough/ADOFAI-WebModule/wiki/Documentation#non-static-actions) `ADOFAI.Action[]`
 
-- Export() `string`
+- [Export()](https://github.com/CrackThrough/ADOFAI-WebModule/wiki/Documentation#non-static-export) `string`
 
 #### Static
 
-- Color `class`
-- Enums `Object`
-- PathData `class`
-- Settings `Object`
-- Action `class`
+- [Color](https://github.com/CrackThrough/ADOFAI-WebModule/wiki/Documentation#static-color) `class`
+- [Enums](https://github.com/CrackThrough/ADOFAI-WebModule/wiki/Documentation#static-enums) `Object`
+- [PathData](https://github.com/CrackThrough/ADOFAI-WebModule/wiki/Documentation#static-pathdata) `class`
+- [Settings](https://github.com/CrackThrough/ADOFAI-WebModule/wiki/Documentation#static-settings) `Object`
+- [Action](https://github.com/CrackThrough/ADOFAI-WebModule/wiki/Documentation#static-action) `class`
 
-- Import() `ADOFAI`
+- [Import()](https://github.com/CrackThrough/ADOFAI-WebModule/wiki/Documentation#static-import) `ADOFAI`
 
 ### [Non-static] pathData
 
@@ -245,3 +245,9 @@ for (var i = 0; i < 5; i++) {
   level.actions.push(action); // push the action
 }
 ```
+
+### [Static] Import()
+
+Imports a level from a JSON-like string.
+
+Usage: `var level = ADOFAI.Import(str);`
